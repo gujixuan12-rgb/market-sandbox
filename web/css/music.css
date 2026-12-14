@@ -1,0 +1,25 @@
+/* 背景音乐按钮（视频部）：顶栏 ⚙ 左边。说明见 docs/背景音乐接口.md */
+#top .musicbox { position: relative; }
+#top .musicbox .mbtn { width: 34px; height: 29px; padding: 0; display: flex; align-items: center; justify-content: center; color: var(--text); }
+#top .musicbox .mbtn svg { display: block; image-rendering: pixelated; }
+#top .musicbox .mbtn.playing { color: var(--gold); }
+#top .musicbox .mbtn.playing svg path:nth-child(1) { animation: mpulse 1s steps(2) infinite; }
+#top .musicbox .mbtn.muted { color: var(--dim); }
+@keyframes mpulse { 50% { opacity: 0.75; } }
+#top .musicbox .mpanel { display: none; position: absolute; right: -44px; top: 36px; width: 236px; background: #141824; border: 2px solid var(--hi); padding: 8px 10px 8px; z-index: 30; box-shadow: 0 4px 0 rgba(0,0,0,0.4); }
+#top .musicbox .mpanel::before { content: ''; position: absolute; right: 54px; top: -8px; border: 6px solid transparent; border-bottom: 6px solid var(--hi); border-top: 0; }
+#top .musicbox.open .mpanel { display: block; animation: tin 0.15s steps(3); }
+#top .musicbox .mhead { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 6px; }
+#top .musicbox .mhead b { color: var(--gold); font-weight: normal; }
+#top .musicbox .mhead span { color: var(--dim); }
+#top .musicbox .mvol { display: flex; align-items: center; gap: 8px; margin: 2px 0 8px; }
+#top .musicbox .mnum { min-width: 34px; text-align: right; color: var(--text); }
+#top .musicbox input[type=range] { -webkit-appearance: none; appearance: none; flex: 1; height: 10px; margin: 0; background: linear-gradient(90deg, var(--gold) 0 var(--p, 70%), #232a3e var(--p, 70%) 100%); border: 2px solid #39425e; cursor: pointer; }
+#top .musicbox input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 10px; height: 16px; background: #fbf8ef; border: 2px solid #20242f; box-shadow: 0 2px 0 rgba(0,0,0,0.35); }
+#top .musicbox input[type=range]::-moz-range-thumb { width: 8px; height: 14px; background: #fbf8ef; border: 2px solid #20242f; border-radius: 0; }
+#top .musicbox .mver { display: flex; gap: 4px; }
+#top .musicbox .mver button { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 3px 7px 4px; text-align: left; }
+#top .musicbox .mver button b { font-weight: normal; }
+#top .musicbox .mver button small { font-size: 12px; color: var(--dim); }
+#top .musicbox .mver button.on small { color: #4a4220; }
+#top .musicbox .mfoot { margin-top: 6px; color: var(--dim); }

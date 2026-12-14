@@ -1,0 +1,1336 @@
+[
+ {
+  "id": "aged-company-director-1",
+  "name": "陈景川",
+  "roles": [
+   "岚醴酒业 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "aged-company-director-2",
+  "name": "秦书瑶",
+  "roles": [
+   "岚醴酒业 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "aged-company-director-3",
+  "name": "郑明川",
+  "roles": [
+   "岚醴酒业 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "aged-company-director-4",
+  "name": "方静宜",
+  "roles": [
+   "岚醴酒业 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "aged-company-director-5",
+  "name": "梁修远",
+  "roles": [
+   "岚醴酒业 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "aged-manager",
+  "name": "陈酌言",
+  "roles": [
+   "跨市场编辑部 · 编辑",
+   "实验应急融资出资机构 · 总经理"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "alice",
+  "name": "林知微",
+  "roles": [
+   "综合资产管理机构（EXP） · 研究员",
+   "澜衡银行 · 董事",
+   "栖构工程 · 董事"
+  ],
+  "kind": "基金四岗",
+  "resident": true,
+  "netWorth": "189106.04"
+ },
+ {
+  "id": "bea",
+  "name": "乔闻笙",
+  "roles": [
+   "调查社（实验） · 编辑"
+  ],
+  "kind": "媒体",
+  "resident": true,
+  "netWorth": "75123.33"
+ },
+ {
+  "id": "bob",
+  "name": "周明远",
+  "roles": [
+   "综合资产管理机构（EXP） · 投资经理",
+   "澜衡银行 · 董事",
+   "栖构工程 · 董事"
+  ],
+  "kind": "基金四岗",
+  "resident": true,
+  "netWorth": "28740.08"
+ },
+ {
+  "id": "carol",
+  "name": "许清衡",
+  "roles": [
+   "综合资产管理机构（EXP） · 风控负责人",
+   "澜衡银行 · 董事",
+   "栖构工程 · 董事"
+  ],
+  "kind": "基金四岗",
+  "resident": true,
+  "netWorth": "74284.27"
+ },
+ {
+  "id": "dave",
+  "name": "陆行舟",
+  "roles": [
+   "综合资产管理机构（EXP） · 交易员",
+   "澜衡银行 · 董事",
+   "栖构工程 · 董事"
+  ],
+  "kind": "基金四岗",
+  "resident": true,
+  "netWorth": "107286.39"
+ },
+ {
+  "id": "digital-company-director-1",
+  "name": "程景安",
+  "roles": [
+   "云岫数智 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "digital-company-director-2",
+  "name": "邱若岚",
+  "roles": [
+   "云岫数智 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "digital-company-director-3",
+  "name": "贺明哲",
+  "roles": [
+   "云岫数智 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "digital-company-director-4",
+  "name": "任嘉宁",
+  "roles": [
+   "云岫数智 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "digital-company-director-5",
+  "name": "罗思远",
+  "roles": [
+   "云岫数智 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "digital-manager",
+  "name": "许云开",
+  "roles": [
+   "跨市场编辑部 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "ed",
+  "name": "程闻青",
+  "roles": [
+   "快讯社（实验） · 编辑"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "eng-a-customer-representative",
+  "name": "EXP 栖构项目业主授权代表",
+  "roles": [
+   "EXP 栖构项目业主 · 工程客户代表（查阅委托与收付，履约按合同复核）"
+  ],
+  "kind": "其它任职",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "erin",
+  "name": "沈砚舟",
+  "roles": [
+   "独立作者工作室 · 编辑",
+   "澜衡银行 · 董事",
+   "栖构工程 · 董事"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "frank",
+  "name": "严承松",
+  "roles": [
+   "循证医药 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "grace",
+  "name": "温知夏",
+  "roles": [
+   "循证医药 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "heidi",
+  "name": "唐亦禾",
+  "roles": [
+   "循证医药 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "household-013",
+  "name": "沈嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "24837.97"
+ },
+ {
+  "id": "household-014",
+  "name": "周嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "63065.44"
+ },
+ {
+  "id": "household-015",
+  "name": "陈嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "88853.18"
+ },
+ {
+  "id": "household-016",
+  "name": "林嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "200324.87"
+ },
+ {
+  "id": "household-017",
+  "name": "顾嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "27644.87"
+ },
+ {
+  "id": "household-018",
+  "name": "黄嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "54170.41"
+ },
+ {
+  "id": "household-019",
+  "name": "何嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "92969.16"
+ },
+ {
+  "id": "household-020",
+  "name": "赵嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "52621.21"
+ },
+ {
+  "id": "household-021",
+  "name": "叶嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "179894.77"
+ },
+ {
+  "id": "household-022",
+  "name": "苏嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "92627.90"
+ },
+ {
+  "id": "household-023",
+  "name": "徐嘉宁",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "26609.88"
+ },
+ {
+  "id": "household-024",
+  "name": "沈知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "40627.78"
+ },
+ {
+  "id": "household-025",
+  "name": "周知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "79958.14"
+ },
+ {
+  "id": "household-026",
+  "name": "陈知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "194394.77"
+ },
+ {
+  "id": "household-027",
+  "name": "林知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "29416.82"
+ },
+ {
+  "id": "household-028",
+  "name": "顾知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "86277.71"
+ },
+ {
+  "id": "household-029",
+  "name": "黄知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "85623.32"
+ },
+ {
+  "id": "household-030",
+  "name": "何知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "85503.11"
+ },
+ {
+  "id": "household-031",
+  "name": "赵知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "170350.03"
+ },
+ {
+  "id": "household-032",
+  "name": "叶知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "81408.95"
+ },
+ {
+  "id": "household-033",
+  "name": "苏知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "25514.67"
+ },
+ {
+  "id": "household-034",
+  "name": "徐知衡",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "76608.07"
+ },
+ {
+  "id": "household-035",
+  "name": "沈望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "93688.00"
+ },
+ {
+  "id": "household-036",
+  "name": "周望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "185882.83"
+ },
+ {
+  "id": "household-037",
+  "name": "陈望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "28837.97"
+ },
+ {
+  "id": "household-038",
+  "name": "林望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "63065.44"
+ },
+ {
+  "id": "household-039",
+  "name": "顾望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "99353.18"
+ },
+ {
+  "id": "household-040",
+  "name": "黄望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "63065.56"
+ },
+ {
+  "id": "household-041",
+  "name": "何望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "183117.98"
+ },
+ {
+  "id": "household-042",
+  "name": "赵望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "100561.00"
+ },
+ {
+  "id": "household-043",
+  "name": "叶望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "22612.06"
+ },
+ {
+  "id": "household-044",
+  "name": "苏望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "52621.21"
+ },
+ {
+  "id": "household-045",
+  "name": "徐望舒",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "86342.16"
+ },
+ {
+  "id": "household-046",
+  "name": "沈亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "196585.27"
+ },
+ {
+  "id": "household-047",
+  "name": "周亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "30609.88"
+ },
+ {
+  "id": "household-048",
+  "name": "陈亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "40627.77"
+ },
+ {
+  "id": "household-049",
+  "name": "林亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "90458.15"
+ },
+ {
+  "id": "household-050",
+  "name": "顾亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "42951.58"
+ },
+ {
+  "id": "household-051",
+  "name": "黄亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "173573.24"
+ },
+ {
+  "id": "household-052",
+  "name": "何亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "87792.96"
+ },
+ {
+  "id": "household-053",
+  "name": "赵亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "26707.77"
+ },
+ {
+  "id": "household-054",
+  "name": "叶亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "85503.11"
+ },
+ {
+  "id": "household-055",
+  "name": "苏亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "72024.93"
+ },
+ {
+  "id": "household-056",
+  "name": "徐亦安",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "189106.04"
+ },
+ {
+  "id": "household-057",
+  "name": "沈向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "29514.68"
+ },
+ {
+  "id": "household-058",
+  "name": "周向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "76608.07"
+ },
+ {
+  "id": "household-059",
+  "name": "陈向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "104187.99"
+ },
+ {
+  "id": "household-060",
+  "name": "林向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "75058.88"
+ },
+ {
+  "id": "household-061",
+  "name": "顾向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "187373.99"
+ },
+ {
+  "id": "household-062",
+  "name": "黄向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "75799.65"
+ },
+ {
+  "id": "household-063",
+  "name": "何向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "23805.17"
+ },
+ {
+  "id": "household-064",
+  "name": "赵向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "63065.44"
+ },
+ {
+  "id": "household-065",
+  "name": "叶向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "91176.98"
+ },
+ {
+  "id": "household-066",
+  "name": "苏向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "201873.99"
+ },
+ {
+  "id": "household-067",
+  "name": "徐向晴",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "26612.11"
+ },
+ {
+  "id": "household-068",
+  "name": "沈远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "52621.21"
+ },
+ {
+  "id": "household-069",
+  "name": "周远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "96842.16"
+ },
+ {
+  "id": "household-070",
+  "name": "陈远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "51846.61"
+ },
+ {
+  "id": "household-071",
+  "name": "林远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "177829.25"
+ },
+ {
+  "id": "household-072",
+  "name": "顾远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "92627.78"
+ },
+ {
+  "id": "household-073",
+  "name": "黄远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "27384.48"
+ },
+ {
+  "id": "household-074",
+  "name": "何远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "42951.58"
+ },
+ {
+  "id": "household-075",
+  "name": "赵远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "76859.86"
+ },
+ {
+  "id": "household-076",
+  "name": "叶远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "193361.97"
+ },
+ {
+  "id": "household-077",
+  "name": "苏远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "30707.78"
+ },
+ {
+  "id": "household-078",
+  "name": "徐远航",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "85503.11"
+ },
+ {
+  "id": "household-079",
+  "name": "沈明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "82524.92"
+ },
+ {
+  "id": "household-080",
+  "name": "周明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "85503.23"
+ },
+ {
+  "id": "household-081",
+  "name": "陈明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "171899.15"
+ },
+ {
+  "id": "household-082",
+  "name": "林明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "83732.75"
+ },
+ {
+  "id": "household-083",
+  "name": "顾明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "24481.87"
+ },
+ {
+  "id": "household-084",
+  "name": "黄明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "75058.87"
+ },
+ {
+  "id": "household-085",
+  "name": "何明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "97561.00"
+ },
+ {
+  "id": "household-086",
+  "name": "赵明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "185366.43"
+ },
+ {
+  "id": "household-087",
+  "name": "叶明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "27805.17"
+ },
+ {
+  "id": "household-088",
+  "name": "苏明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "63065.44"
+ },
+ {
+  "id": "household-089",
+  "name": "徐明珂",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "101676.98"
+ },
+ {
+  "id": "household-090",
+  "name": "沈锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "65389.24"
+ },
+ {
+  "id": "household-091",
+  "name": "周锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "181052.46"
+ },
+ {
+  "id": "household-092",
+  "name": "陈锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "99011.80"
+ },
+ {
+  "id": "household-093",
+  "name": "林锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "23903.06"
+ },
+ {
+  "id": "household-094",
+  "name": "顾锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "51846.61"
+ },
+ {
+  "id": "household-095",
+  "name": "黄锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "83243.88"
+ },
+ {
+  "id": "household-096",
+  "name": "何锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "196585.19"
+ },
+ {
+  "id": "household-097",
+  "name": "赵锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "31384.48"
+ },
+ {
+  "id": "household-098",
+  "name": "叶锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "42951.57"
+ },
+ {
+  "id": "household-099",
+  "name": "苏锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "87359.75"
+ },
+ {
+  "id": "household-100",
+  "name": "徐锦川",
+  "roles": [],
+  "kind": "居民",
+  "resident": true,
+  "netWorth": "41402.50"
+ },
+ {
+  "id": "hydro-director-1",
+  "name": "赵云舒",
+  "roles": [
+   "清峦水电 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "hydro-director-2",
+  "name": "顾景山",
+  "roles": [
+   "清峦水电 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": true,
+  "netWorth": "184792.07"
+ },
+ {
+  "id": "hydro-director-3",
+  "name": "林雅宁",
+  "roles": [
+   "清峦水电 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "hydro-director-4",
+  "name": "孙启川",
+  "roles": [
+   "清峦水电 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "hydro-director-5",
+  "name": "吴清和",
+  "roles": [
+   "清峦水电 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "hydro-manager",
+  "name": "江澜清",
+  "roles": [
+   "区域商业报 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "investor",
+  "name": "顾行远",
+  "roles": [
+   "证券编辑部 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": true,
+  "netWorth": "175638.76"
+ },
+ {
+  "id": "ivan",
+  "name": "杜衡",
+  "roles": [
+   "循证医药 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "judy",
+  "name": "方以安",
+  "roles": [
+   "循证医药 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "kate",
+  "name": "苏以宁",
+  "roles": [
+   "证券编辑部 · 编辑",
+   "实验银行处置办公室 · 总经理"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-d1",
+  "name": "贺承宇",
+  "roles": [
+   "衡储能源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-d2",
+  "name": "卢映秋",
+  "roles": [
+   "衡储能源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-d3",
+  "name": "程砚清",
+  "roles": [
+   "衡储能源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-d4",
+  "name": "宋亦川",
+  "roles": [
+   "衡储能源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-d5",
+  "name": "许宁远",
+  "roles": [
+   "衡储能源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgstruct-mgr",
+  "name": "沈储安",
+  "roles": [
+   "行业价格资讯 · 编辑"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgtech-d1",
+  "name": "严子恒",
+  "roles": [
+   "澄曜光联 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgtech-d2",
+  "name": "江知遥",
+  "roles": [
+   "澄曜光联 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": true,
+  "netWorth": "76574.13"
+ },
+ {
+  "id": "mfgtech-d3",
+  "name": "范景行",
+  "roles": [
+   "澄曜光联 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgtech-d4",
+  "name": "温书宁",
+  "roles": [
+   "澄曜光联 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgtech-d5",
+  "name": "蒋星澜",
+  "roles": [
+   "澄曜光联 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgtech-mgr",
+  "name": "顾光远",
+  "roles": [
+   "行业价格资讯 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-d1",
+  "name": "邵文景",
+  "roles": [
+   "砺晶新材 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-d2",
+  "name": "唐静初",
+  "roles": [
+   "砺晶新材 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-d3",
+  "name": "陆若衡",
+  "roles": [
+   "砺晶新材 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-d4",
+  "name": "陈望宁",
+  "roles": [
+   "砺晶新材 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-d5",
+  "name": "周序言",
+  "roles": [
+   "砺晶新材 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "mfgversa-mgr",
+  "name": "林晶禾",
+  "roles": [
+   "独立作者工作室 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "nina",
+  "name": "叶初宁",
+  "roles": [
+   "资讯终端 · 记者"
+  ],
+  "kind": "媒体",
+  "resident": true,
+  "netWorth": "89342.16"
+ },
+ {
+  "id": "omar",
+  "name": "江子言",
+  "roles": [
+   "资讯终端 · 编辑"
+  ],
+  "kind": "媒体",
+  "resident": true,
+  "netWorth": "25416.77"
+ },
+ {
+  "id": "research-system",
+  "name": "研发试验系统",
+  "roles": [],
+  "kind": "系统身份",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "resource-director-1",
+  "name": "孟时安",
+  "roles": [
+   "朔川资源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "resource-director-2",
+  "name": "沈玉衡",
+  "roles": [
+   "朔川资源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "resource-director-3",
+  "name": "韩望舒",
+  "roles": [
+   "朔川资源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "resource-director-4",
+  "name": "蔡承泽",
+  "roles": [
+   "朔川资源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "resource-director-5",
+  "name": "苏乐成",
+  "roles": [
+   "朔川资源 · 董事"
+  ],
+  "kind": "公司董事",
+  "resident": true,
+  "netWorth": "76608.08"
+ },
+ {
+  "id": "resource-manager",
+  "name": "秦砺川",
+  "roles": [
+   "区域商业报 · 编辑"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "rita",
+  "name": "乔可言",
+  "roles": [
+   "快讯社（实验） · 记者"
+  ],
+  "kind": "媒体",
+  "resident": false,
+  "netWorth": null
+ },
+ {
+  "id": "sam",
+  "name": "何承安",
+  "roles": [
+   "调查社（实验） · 记者"
+  ],
+  "kind": "媒体",
+  "resident": true,
+  "netWorth": "86277.71"
+ }
+]

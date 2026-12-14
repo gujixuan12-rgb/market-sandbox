@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+kernel/target/
+kernel/runtime/
+kernel/logs/
+runs/
+replay-work/
+config/spend.json

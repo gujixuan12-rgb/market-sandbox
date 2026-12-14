@@ -1,0 +1,62 @@
+/* 合并版的桥：顶层切换（小镇 / 股市 · 上帝视角 / 经营）和两边的互跳按钮。两个页面共用这一份。 */
+
+/* ---------- 顶层切换：两边同一个形状、同一组颜色，字体跟着各自的页面 ---------- */
+.cb-switch { display: inline-flex; flex: none; align-items: stretch; gap: 2px; padding: 2px; background: #0c111b; border: 1px solid #3a4562; border-radius: 4px; }
+#top .cb-switch button, .top .cb-switch button {
+  all: unset; box-sizing: border-box; cursor: pointer; white-space: nowrap; color: #c9cfdc; border-radius: 3px;
+  font: inherit; line-height: 20px; padding: 2px 10px; text-align: center;
+}
+#top .cb-switch button:hover, .top .cb-switch button:hover { background: #1f2638; color: #fff; }
+#top .cb-switch button.on, .top .cb-switch button.on { background: #ffe36b; color: #1b1f2b; cursor: default; }
+#top .cb-switch button[disabled], .top .cb-switch button[disabled] { opacity: .38; cursor: not-allowed; background: none; color: #c9cfdc; }
+#top .cb-switch button:focus-visible, .top .cb-switch button:focus-visible { outline: 2px solid #ffe36b; outline-offset: 1px; }
+
+/* 像素小城：像素字体只在 12px 的整数倍清楚，保持 12px */
+html.cb-pixel #top .cb-switch { margin-left: 2px; }
+html.cb-pixel #top .cb-switch button { font-size: 12px; padding: 2px 9px; }
+
+/* 上帝视角：1920×1080 舞台会整体缩放，这里按舞台尺寸写 */
+html.cb-god .top .cb-switch { padding: 3px; border-radius: 6px; }
+html.cb-god .top .cb-switch button { font-size: 14px; font-weight: 600; line-height: 22px; padding: 4px 14px; border-radius: 4px; }
+html.cb-god[data-theme="light"] .top .cb-switch { background: #1b2433; border-color: #1b2433; }
+
+/* ---------- 互跳按钮 ---------- */
+/* 像素小城检视面板 */
+#inspector .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+#inspector .actions button.cb-link { color: #ffe36b; border-color: #7a6a2c; }
+#inspector .actions button.cb-link:hover { background: #3a3420; }
+#inspector .cb-more { margin-top: 6px; }
+#inspector .cb-more button.cb-link { color: #ffe36b; border-color: #7a6a2c; }
+
+/* 上帝视角抽屉头 */
+.dw-head .cb-x { margin-left: auto; flex: none; white-space: nowrap; font-size: 13px; font-weight: 600; color: #1b1f2b; background: #ffe36b; border: 1px solid #ffe36b; border-radius: 99px; padding: 5px 13px; }
+.dw-head .cb-x:hover { filter: brightness(1.06); }
+.dw-head .cb-x + .x { margin-left: 0; }
+
+/* ---------- 像素小城：停业、楼里的人、提示词说明 ---------- */
+#ticker .tk.halted { opacity: .5; }
+#ticker .tk.halted .p { color: var(--dim); letter-spacing: 2px; }
+
+/* 选中 / 跟随的人在楼里：楼顶的标记（衣服颜色） */
+#cb-pin { position: fixed; left: 0; top: 0; z-index: 4; pointer-events: none; will-change: transform; }
+#cb-pin[hidden] { display: none; }
+#cb-pin .tag { position: absolute; left: 0; bottom: 34px; transform: translateX(-50%); white-space: nowrap; background: #141824; border: 2px solid var(--c, #ffe36b); box-shadow: 0 3px 0 rgba(0,0,0,.45); padding: 2px 8px 3px; font: 12px/1.4 FusionPixel, "PingFang SC", sans-serif; color: #ece6d6; }
+#cb-pin .tag b { color: var(--c, #ffe36b); font-weight: normal; margin-right: 6px; filter: brightness(1.35); }
+#cb-pin .stem { position: absolute; left: -1px; bottom: 12px; width: 3px; height: 22px; background: var(--c, #ffe36b); }
+#cb-pin .stem::after { content: ''; position: absolute; left: -4px; bottom: -6px; border: 5px solid transparent; border-top: 6px solid var(--c, #ffe36b); }
+#cb-pin .ring { position: absolute; left: -9px; bottom: -4px; width: 18px; height: 8px; border: 2px solid var(--c, #ffe36b); border-radius: 50%; animation: cbpulse 1.2s steps(6) infinite; }
+@keyframes cbpulse { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(2.2); opacity: 0; } }
+
+#inspector .cb-where { margin: 8px 0 2px; padding: 5px 8px; background: rgba(255,227,107,.10); border-left: 3px solid #ffe36b; }
+#inspector .cb-where b { display: block; color: #ffe36b; font-weight: normal; }
+#inspector .cb-where span { color: var(--dim); }
+#modal .cb-note { margin: 0 0 8px; padding: 5px 8px; border-left: 3px solid #7a6a2c; color: var(--dim); }
+#ticker .tk.notoday .p { color: var(--dim); }
+
+/* 行情条：现价 · 今日 · 累计 */
+#ticker { width: 286px; }
+#ticker .tk { grid-template-columns: 1fr 44px 58px 58px; }
+#ticker .tk .cum { grid-column: 4; text-align: right; }
+#ticker .tk .cum.up { color: var(--up); } #ticker .tk .cum.down { color: var(--down); } #ticker .tk .cum.flat { color: var(--dim); }
+#ticker .tk.tkh { color: var(--dim); cursor: default; } #ticker .tk.tkh:hover { background: none; } #ticker .tk.tkh span { color: var(--dim) !important; }
+#ticker .tk.halted .cum { color: var(--dim); letter-spacing: 2px; }

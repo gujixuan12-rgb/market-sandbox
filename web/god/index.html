@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>市场沙盘 · 上帝视角</title>
+<link rel="stylesheet" href="app.css">
+<script src="opening-runs.js"></script>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../bridge/bridge.css">
+<script src="../bridge/manifest.js"></script>
+</head>
+<body>
+<div id="stage">
+  <header class="top">
+    <div class="brand"><span class="seal">市</span>市场沙盘<small>上帝视角</small></div>
+    <div class="seg" id="view" hidden></div>
+    <div class="clock num" id="clock"></div>
+    <button class="pp" id="pp" title="播放 / 暂停（空格）">▶</button>
+    <div class="speed" id="speed"></div>
+    <div class="scrub" id="scrub" title="拖动回看任一时刻"><canvas id="scrubcv"></canvas></div>
+    <div class="stats" id="stats"></div>
+    <button class="tool" id="theme" title="明暗（D）">明 / 暗</button>
+  </header>
+
+  <section class="col left">
+    <div class="hd"><span id="q-count">十家上市公司</span> <b id="q-note"></b></div>
+    <div class="quotes" id="quotes"></div>
+    <div class="tabs" id="tabs">
+      <button data-tab="people" class="on">人物</button><button data-tab="docs">文件、稿件、私信</button><button data-tab="board">治理与生活</button>
+    </div>
+    <div class="filter" id="filter"></div>
+    <div class="list" id="list"></div>
+  </section>
+
+  <section class="col mid">
+    <div class="s-head" id="s-head"></div>
+    <div class="chart"><canvas id="chart"></canvas></div>
+    <div class="under">
+      <div class="book"><div class="hd">五档盘口 <b id="book-note"></b></div><div id="book"></div></div>
+      <div class="tape"><div class="hd">逐笔成交 <b id="tape-note"></b></div><div class="list" id="tape"></div></div>
+    </div>
+  </section>
+
+  <section class="col right">
+    <div class="hd">此刻，每个人在做什么 <b id="feed-note"></b></div>
+    <div class="filter" id="feed-filter"></div>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <section id="town" hidden></section>
+
+  <aside class="drawer" id="drawer">
+    <div class="dw-head" id="dw-head"></div>
+    <div class="dw-body" id="dw-body"></div>
+  </aside>
+</div>
+<script>
+  // 默认读 data/（最新一次运行）；网址加 ?run=run-04 读 data-run-04/（保留的旧运行）
+  var RUN_PARAM = (new URLSearchParams(location.search).get("run") || "").replace(/[^a-z0-9-]/g, "");
+  // 合并版：没指定运行、或指定的运行没打进包，就打开默认运行
+  var CB = window.COMBINED || {}; if (!RUN_PARAM || !(CB.god || {})[RUN_PARAM]) RUN_PARAM = CB.defaultRun || RUN_PARAM;
+  var DATA_DIR = RUN_PARAM ? "data-" + RUN_PARAM : "data";
+  document.write('<script src="' + DATA_DIR + '/run.js"><\/script><script src="' + DATA_DIR + '/prompt-index.js"><\/script>');
+  // 开局账户（tools/opening_holdings.py 生成；opening-runs.js 里登记过的运行才有）
+  if ((window.OPENING_RUNS || []).indexOf(RUN_PARAM) >= 0) document.write('<script src="' + DATA_DIR + '/opening.js"><\/script>');
+</script>
+<script>
+  // 小镇开局的运行另有每天的公司账（town.js，导出时 meta.town 为真才有）
+  if (window.RUN && window.RUN.meta && window.RUN.meta.town) document.write('<script src="' + DATA_DIR + '/town.js"><\/script>');
+</script>
+<script src="names.js"></script>
+<script src="marketinfo.js"></script>
+<script src="analysis.js"></script>
+<link rel="stylesheet" href="townview.css">
+<script src="townview.js"></script>
+<script src="app.js"></script>
+<script src="../bridge/bridge.js" data-page="god"></script>
+</body>
+</html>

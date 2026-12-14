@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>像素小城</title>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/music.css">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="bridge/bridge.css">
+<script src="bridge/manifest.js"></script>
+</head>
+<body>
+<canvas id="world"></canvas>
+<header id="top"></header>
+<aside id="feed"></aside>
+<aside id="inspector"></aside>
+<section id="ticker"></section>
+<footer id="timeline"></footer>
+<div id="toasts"></div>
+<div id="tip"></div>
+<div id="modal"></div>
+<div id="help">
+  <div class="win">
+    <h2>像素小城</h2>
+    <p>这是「市场沙盘」一次真实运行的回放。镇上 172 个人都是大模型扮演的：董事开会任命经理、经理经营公司、居民上班买菜、全职投资者在交易所挂单。</p>
+    <ul>
+      <li><b>头上的气泡</b>是他那一刻的原话（模型给出的理由），一字未改。点气泡或点人，右边能看他所有的决定，还能翻到当时世界给他看的提示词。</li>
+      <li><b>钱、委托、成交、公告</b>都读自运行账本；楼上的价格、交易所大屏、公司现金涨跌也是。</li>
+      <li><b>人走在哪条路上</b>是按身份和作息推出来的（账本里没有坐标）。但他在哪家公司开会、办事的那段时间，人就在那栋楼里。</li>
+      <li><b>天气、流感、节庆</b>用这次运行那版内核自己的公式、同一个开局种子算出（和居民当时看到的公开消息核对一致）：热浪、大风大雨、降温、落叶、积雪、流感时戴口罩的人、中秋和年节的灯笼、月亮和烟花。顶栏的天气卡鼠标移上去能看消费信心、镇外景气和风潮。</li>
+      <li>装饰车流没有人开，可以在顶栏关掉。</li>
+    </ul>
+    <p class="legend"><b>衣服颜色</b>　<i style="background:#2d3142"></i>董事　<i style="background:#3b6ea8"></i>经理　<i style="background:#d9a33b"></i>全职投资者　<i style="background:#e8873a"></i>公司员工　<i style="background:#8fb3c9"></i>居民　<i style="background:#c0392b"></i>媒体　<i style="background:#1f3b5a"></i>基金</p>
+    <p class="keys">导览：→ / PageDown / 翻页笔 下一章，← 上一章，Esc 退出导览，T 开关导览<br>自由看：拖动移镜头、滚轮缩放、空格暂停、Shift+← → 前后一小时、1–5 换速度、F 跟随选中的人</p>
+    <button onclick="document.getElementById('help').classList.remove('open')">开始看</button>
+  </div>
+</div>
+<div id="loading"><div class="box"><b>像素小城</b><span id="loadmsg">准备中…</span></div></div>
+<script src="data/runs.js"></script>
+<script src="config/city.config.js"></script>
+<script src="js/art.js"></script>
+<script src="js/feed.js"></script>
+<script src="js/text.js"></script>
+<script src="js/city.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/tour.js"></script>
+<script src="bridge/names.js"></script>
+<script src="bridge/bridge.js" data-page="pixel"></script>
+<script src="bridge/introhls.js"></script>
+<script src="js/main.js"></script>
+<script src="js/music.js"></script>
+</body>
+</html>
